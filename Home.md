@@ -4,3 +4,4 @@ Esta es una Wiki para poder complementar detalles de otros elementos de otras Wi
 
 ## Indice
 
+- [Guía para depurar con gdb en Linux](https://github.com/Jobenas/arqui_telecom_2025-2/wiki/Gu%C3%ADa-para-el-uso-de-gdb-para-depurar-programas-en-Linux)
